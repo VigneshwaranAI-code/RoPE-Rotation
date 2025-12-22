@@ -8,6 +8,10 @@
 <p align="center">
   <b>Figure:</b> PyTorch RoPE implementation mapped directly to mathematical rotation
 </p>
+<a href="https://arxiv.org/abs/2104.09864">
+  <button>📄 View Research Paper</button>
+</a>
+
 
 
 This repository provides a **from-scratch PyTorch implementation of Rotary Positional Embeddings (RoPE)** and a **clear mathematical walkthrough** proving that the code is *exactly equivalent* to the underlying rotation geometry.
