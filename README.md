@@ -1,5 +1,15 @@
 # Rotary Positional Embedding (RoPE) — From PyTorch Code to Math
 
+
+<p align="center">
+  <img src="ROPE_Math.png" width="900"/>
+</p>
+
+<p align="center">
+  <b>Figure:</b> PyTorch RoPE implementation mapped directly to mathematical rotation
+</p>
+
+
 This repository provides a **from-scratch PyTorch implementation of Rotary Positional Embeddings (RoPE)** and a **clear mathematical walkthrough** proving that the code is *exactly equivalent* to the underlying rotation geometry.
 
 RoPE is used in most modern LLMs such as **LLaMA, GPT-NeoX, Mistral, Qwen**, and others to encode **relative positional information** efficiently.
