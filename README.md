@@ -9,7 +9,7 @@
   <b>Figure:</b> PyTorch RoPE implementation mapped directly to mathematical rotation
 </p>
 <a href="https://arxiv.org/abs/2104.09864">
-  <button>📄 View Research Paper</button>
+  <button align="center">📄 View Research Paper</button>
 </a>
 
 
