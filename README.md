@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="ROPE_Math.png" width="900"/>
+  <img src="ROPE+Math.png" width="900"/>
 </p>
 
 <p align="center">
