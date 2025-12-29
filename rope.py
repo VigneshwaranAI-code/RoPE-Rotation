@@ -1,4 +1,4 @@
-
+                         
 import torch 
 
 import torch
@@ -6,7 +6,7 @@ import torch
 class ROPE:
     def __init__(self, base=10000):
         self.base = base
-
+         
     def build_cache(self, seq_len, head_dim, device="cpu"):
         assert head_dim % 2 == 0
 
@@ -32,3 +32,4 @@ class ROPE:
 
     def apply_rope(self, x, sin, cos):
         return (x * cos) + (self.rotate_half(x) * sin)
+
